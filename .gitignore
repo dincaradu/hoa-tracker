@@ -1,0 +1,23 @@
+node_modules/
+dist/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# User uploads (keep directory placeholder only)
+uploads/*
+!uploads/.gitkeep
+
+# Logs & temp files
+*.log
+npm-debug.log*
+bun-debug.log*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/

@@ -1,0 +1,37 @@
+{
+  "name": "tracker-hoa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun run scripts/dev.ts",
+    "dev:api": "bun --watch src/server/index.ts",
+    "dev:web": "bunx vite",
+    "build": "bunx vite build",
+    "start": "bun run src/server/index.ts",
+    "db:generate": "bunx drizzle-kit generate",
+    "db:push": "bunx drizzle-kit push",
+    "db:seed": "bun run src/server/db/seed.ts",
+    "typecheck": "bunx tsc --noEmit",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@elysiajs/cors": "^1.3.3",
+    "drizzle-orm": "^0.44.0",
+    "elysia": "^1.3.2",
+    "lucide-react": "^0.511.0",
+    "postgres": "^3.4.5",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.7",
+    "@types/bun": "^1.2.15",
+    "@types/react": "^19.1.4",
+    "@types/react-dom": "^19.1.4",
+    "@vitejs/plugin-react": "^4.5.0",
+    "drizzle-kit": "^0.31.1",
+    "tailwindcss": "^4.1.7",
+    "typescript": "^5.8.3"
+  }
+}
